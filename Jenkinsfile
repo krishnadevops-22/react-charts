@@ -5,7 +5,7 @@ pipeline{
         stage("verification"){
             steps{
                 sh '''
-                helm -version
+                helm  version
                 if [ $? == 0]
                   echo "Helm installed"
                 else
